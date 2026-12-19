@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vinod Future Tech — Science, technology, amazing facts and how-it's-made videos in Hindi.">
+  <meta name="theme-color" content="#07111f">
+  <title>Vinod Future Tech | Science & Technology</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--text:#eef6ff;--muted:#a8bbcf;--cyan:#25d9f2;--blue:#4388ff;--line:rgba(145,190,230,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#12345a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}.brand{font-weight:900;letter-spacing:.3px;font-size:1.12rem}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;background:linear-gradient(110deg,var(--cyan),#4c8dff);color:#04111e;font-weight:800;box-shadow:0 8px 30px rgba(37,217,242,.18);transition:.2s}.btn:hover{transform:translateY(-2px)}
+    .hero{padding:92px 0 74px;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;margin:14px 0 20px;letter-spacing:-2px}.hero h1 span{background:linear-gradient(90deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:590px;color:var(--muted);font-size:1.1rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .visual{min-height:340px;border:1px solid rgba(37,217,242,.3);border-radius:28px;background:linear-gradient(145deg,rgba(37,217,242,.12),rgba(67,136,255,.05)),#0a192a;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px rgba(0,0,0,.25)}.orbit{width:230px;height:230px;border:1px solid rgba(37,217,242,.5);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 55px rgba(37,217,242,.13),inset 0 0 45px rgba(37,217,242,.08);position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(67,136,255,.55);border-radius:50%;transform:rotate(-28deg);width:310px;height:105px}.orbit:after{transform:rotate(55deg);border-color:rgba(37,217,242,.35)}.chip{font-size:4.2rem;filter:drop-shadow(0 0 20px rgba(37,217,242,.5))}.float{position:absolute;padding:8px 12px;border:1px solid var(--line);background:#10243a;border-radius:10px;color:#c8f8ff;font-size:.78rem;font-weight:700}.f1{top:17%;left:8%}.f2{right:7%;top:24%}.f3{bottom:16%;left:18%}.f4{bottom:12%;right:12%}
+    section{padding:66px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:5px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px;min-height:190px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(37,217,242,.4)}.icon{font-size:2rem}.card h3{margin:12px 0 7px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .video-panel{border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,rgba(37,217,242,.08),rgba(67,136,255,.06));padding:30px;display:flex;justify-content:space-between;align-items:center;gap:24px}.video-panel h3{font-size:1.55rem;margin:0 0 7px}.video-panel p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.aboutbox{padding:28px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}.aboutbox p{color:var(--muted)}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.tag{font-size:.82rem;padding:7px 11px;border-radius:999px;background:#122b43;border:1px solid var(--line);color:#c8f8ff}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:62px 0 42px}.visual{min-height:270px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.video-panel{align-items:flex-start;flex-direction:column}.section-head{display:block}.hero h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">VINOD<span> FUTURE TECH</span></a>
+  <div class="navlinks"><a href="#home">Home</a><a href="#topics">Topics</a><a href="#videos">Videos</a><a href="#about">About</a></div>
+  <a class="btn" href="https://www.youtube.com/@vinodfuturetech" target="_blank" rel="noopener">YouTube चैनल ↗</a>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Science • Technology • Discovery</div>
+      <h1>दुनिया को जानें,<br><span>नई नज़र से।</span></h1>
+      <p>Vinod Future Tech में आपका स्वागत है! यहाँ जानिए साइंस के रहस्य, टेक्नोलॉजी का कमाल, रोचक तथ्य और रोज़मर्रा की चीज़ों के पीछे छिपी पूरी प्रक्रिया — आसान हिंदी में।</p>
+      <div class="actions"><a class="btn" href="https://www.youtube.com/@vinodfuturetech" target="_blank" rel="noopener">▶ वीडियो देखें</a><a class="btn secondary" href="#topics">Explore Topics ↓</a></div>
+    </div>
+    <div class="visual" aria-label="Futuristic technology illustration">
+      <span class="float f1">SCIENCE</span><span class="float f2">INNOVATION</span><span class="float f3">FACTS</span><span class="float f4">TECH</span>
+      <div class="orbit"><div class="chip">⚡</div></div>
+    </div>
+  </div>
+  <section id="topics"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Explore & learn</div><h2>हमारे मुख्य विषय</h2><p>जिज्ञासा से ज्ञान तक — हर वीडियो में कुछ नया।</p></div></div>
+    <div class="grid">
+      <article class="card"><div class="icon">🔬</div><h3>Science Facts</h3><p>मानव शरीर, प्रकृति और विज्ञान से जुड़े दिलचस्प सवालों के सरल जवाब।</p></article>
+      <article class="card"><div class="icon">⚙️</div><h3>How It’s Made</h3><p>फैक्ट्री में चीज़ें कैसे बनती हैं? कच्चे माल से तैयार प्रोडक्ट तक का सफर।</p></article>
+      <article class="card"><div class="icon">💻</div><h3>Technology</h3><p>कंप्यूटर, इलेक्ट्रॉनिक्स, गैजेट्स और आधुनिक तकनीक की आसान जानकारी।</p></article>
+      <article class="card"><div class="icon">🌱</div><h3>Farming & Nature</h3><p>खेती, पौधों, मसालों और प्रकृति से जुड़ी उपयोगी जानकारी।</p></article>
+      <article class="card"><div class="icon">🧠</div><h3>Amazing Knowledge</h3><p>ऐसे रोचक तथ्य जो आपकी सोच और जानकारी दोनों बढ़ाएँ।</p></article>
+      <article class="card"><div class="icon">📱</div><h3>YouTube Shorts</h3><p>कम समय में मज़ेदार, विज़ुअल और ज्ञानवर्धक जानकारी।</p></article>
+    </div>
+  </div></section>
+  <section id="videos"><div class="wrap">
+    <div class="video-panel"><div><div class="eyebrow">Watch & subscribe</div><h3>नए वीडियो YouTube पर देखें</h3><p>Vinod Future Tech को Subscribe करें और नई जानकारी से जुड़े रहें।</p></div><a class="btn" href="https://www.youtube.com/@vinodfuturetech" target="_blank" rel="noopener">Visit YouTube ↗</a></div>
+  </div></section>
+  <section id="about"><div class="wrap about">
+    <div class="aboutbox"><div class="eyebrow">About the channel</div><h2>Vinod Future Tech</h2><p>हमारा उद्देश्य है विज्ञान और टेक्नोलॉजी की जानकारी को सरल, रोचक और सभी के लिए समझने योग्य बनाना। यहाँ आपको सीखने, जानने और नई चीज़ें खोजने का मौका मिलेगा।</p><div class="tags"><span class="tag">Science</span><span class="tag">Technology</span><span class="tag">Hindi Videos</span><span class="tag">Knowledge</span></div></div>
+    <div class="aboutbox"><div class="eyebrow">Stay connected</div><h2>हमसे जुड़े रहें</h2><p>वीडियो देखने, चैनल को सपोर्ट करने और नए अपडेट पाने के लिए हमारे YouTube चैनल पर जाएँ।</p><a class="btn" href="https://www.youtube.com/@vinodfuturetech" target="_blank" rel="noopener">Subscribe Now ↗</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Vinod Future Tech. All rights reserved.</span><span>Made for curious minds ✦</span></div></footer>
+</body></html>
